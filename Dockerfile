@@ -1,5 +1,5 @@
 # Base image (pinned so Dependabot can track and bump it)
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Install required packages and pull in any security fixes for the base image
 RUN apk upgrade --no-cache && apk add --no-cache curl ca-certificates docker-cli
